@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 900" width="1240" height="900">
+  <style>
+    .t { font-family: Arial, Helvetica, sans-serif; fill: #374151; }
+    .muted { fill: #6b7280; }
+    .phone { fill: #ffffff; stroke: #6b7280; stroke-width: 3; }
+    .bar { fill: #f3f4f6; }
+    .box { fill: #e5e7eb; }
+    .outline { fill: none; stroke: #9ca3af; stroke-width: 1.5; }
+    .input { fill: #f9fafb; stroke: #9ca3af; stroke-width: 1.2; }
+    .sel { fill: #d1d5db; }
+    .note { fill: #fef3c7; stroke: #d97706; stroke-width: 1.2; }
+    .nt { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #92400e; }
+    .dash { fill: none; stroke: #d97706; stroke-width: 1.2; stroke-dasharray: 4 3; }
+  </style>
+  <rect width="1240" height="900" fill="#f9fafb"/>
+  <text class="t" x="20" y="28" font-size="16" font-weight="700">Wireframe 5 — Celular (390px)</text>
+  <text class="t muted" x="20" y="48" font-size="12">Média fidelidade · mesmo conteúdo em uma coluna, com menu recolhível</text>
+
+  <!-- Celular 1: Sobre Mim, menu fechado -->
+  <text class="t" x="215" y="84" font-size="14" font-weight="700" text-anchor="middle">Sobre Mim · menu fechado</text>
+  <g transform="translate(40 96)">
+    <rect class="phone" width="350" height="760" rx="34"/>
+    <rect class="bar" x="2" y="22" width="346" height="54"/>
+    <line x1="2" y1="76" x2="348" y2="76" stroke="#d1d5db"/>
+    <text class="t" x="22" y="56" font-size="15" font-weight="700" font-family="monospace">&lt;JU /&gt;</text>
+    <rect class="outline" x="298" y="32" width="34" height="34" rx="8"/>
+    <rect class="box" x="306" y="41" width="18" height="3" fill="#6b7280"/>
+    <rect class="box" x="306" y="48" width="18" height="3" fill="#6b7280"/>
+    <rect class="box" x="306" y="55" width="18" height="3" fill="#6b7280"/>
+
+    <circle class="box" cx="62" cy="134" r="40"/>
+    <circle class="outline" cx="62" cy="134" r="40"/>
+    <text class="t muted" x="116" y="114" font-size="10" letter-spacing="1">BELO HORIZONTE, MG</text>
+    <text class="t" x="116" y="140" font-size="22" font-weight="700">Jose Uliana</text>
+    <text class="t muted" x="116" y="160" font-size="11">Desenvolvedor de Software</text>
+    <text class="t muted" x="116" y="174" font-size="11">em formação</text>
+
+    <text class="t" x="22" y="222" font-size="20" font-weight="700">Sobre Mim</text>
+    <rect class="box" x="22" y="236" width="306" height="9" rx="4.5"/>
+    <rect class="box" x="22" y="252" width="296" height="9" rx="4.5"/>
+    <rect class="box" x="22" y="268" width="306" height="9" rx="4.5"/>
+    <rect class="box" x="22" y="284" width="200" height="9" rx="4.5"/>
+    <rect class="box" x="22" y="306" width="306" height="9" rx="4.5"/>
+    <rect class="box" x="22" y="322" width="290" height="9" rx="4.5"/>
+    <rect class="box" x="22" y="338" width="306" height="9" rx="4.5"/>
+    <rect class="box" x="22" y="354" width="300" height="9" rx="4.5"/>
+    <rect class="box" x="22" y="370" width="160" height="9" rx="4.5"/>
+
+    <rect class="outline" x="22" y="398" width="306" height="128" rx="12"/>
+    <text class="t" x="38" y="426" font-size="14" font-weight="700">Interesses</text>
+    <rect class="box" x="38" y="438" width="106" height="24" rx="12"/>
+    <rect class="box" x="150" y="438" width="46" height="24" rx="12"/>
+    <rect class="box" x="38" y="468" width="146" height="24" rx="12"/>
+    <rect class="box" x="190" y="468" width="80" height="24" rx="12"/>
+    <rect class="box" x="38" y="498" width="80" height="20" rx="10"/>
+
+    <rect class="outline" x="22" y="542" width="306" height="110" rx="12"/>
+    <text class="t" x="38" y="570" font-size="14" font-weight="700">Objetivos profissionais</text>
+    <rect class="box" x="38" y="584" width="272" height="9" rx="4.5"/>
+    <rect class="box" x="38" y="600" width="262" height="9" rx="4.5"/>
+    <rect class="box" x="38" y="616" width="180" height="9" rx="4.5"/>
+
+    <line x1="2" y1="680" x2="348" y2="680" stroke="#d1d5db"/>
+    <circle class="box" cx="141" cy="706" r="11"/>
+    <circle class="box" cx="175" cy="706" r="11"/>
+    <circle class="box" cx="209" cy="706" r="11"/>
+    <text class="t muted" x="175" y="738" font-size="10" text-anchor="middle">© 2026 Jose Uliana</text>
+  </g>
+
+  <!-- Celular 2: menu aberto -->
+  <text class="t" x="615" y="84" font-size="14" font-weight="700" text-anchor="middle">Menu aberto</text>
+  <g transform="translate(440 96)">
+    <rect class="phone" width="350" height="760" rx="34"/>
+    <rect class="bar" x="2" y="22" width="346" height="54"/>
+    <line x1="2" y1="76" x2="348" y2="76" stroke="#d1d5db"/>
+    <text class="t" x="22" y="56" font-size="15" font-weight="700" font-family="monospace">&lt;JU /&gt;</text>
+    <rect class="outline" x="298" y="32" width="34" height="34" rx="8"/>
+    <text class="t" x="315" y="55" font-size="16" text-anchor="middle" font-weight="700">✕</text>
+
+    <!-- conteúdo ao fundo -->
+    <circle class="box" cx="62" cy="134" r="40" opacity="0.5"/>
+    <rect class="box" x="116" y="126" width="160" height="16" rx="8" opacity="0.5"/>
+    <rect class="box" x="22" y="300" width="306" height="9" rx="4.5" opacity="0.5"/>
+    <rect class="box" x="22" y="316" width="280" height="9" rx="4.5" opacity="0.5"/>
+    <rect class="box" x="22" y="332" width="306" height="9" rx="4.5" opacity="0.5"/>
+
+    <!-- painel do menu -->
+    <rect x="2" y="77" width="346" height="250" fill="#ffffff" stroke="#9ca3af" stroke-width="1.2"/>
+    <rect class="sel" x="18" y="92" width="314" height="40" rx="10"/>
+    <text class="t" x="34" y="117" font-size="15" font-weight="700">Sobre Mim</text>
+    <text class="t" x="34" y="161" font-size="15">Projetos</text>
+    <text class="t" x="34" y="205" font-size="15">Experiências</text>
+    <text class="t" x="34" y="249" font-size="15">Contato</text>
+    <rect class="outline" x="22" y="272" width="54" height="34" rx="17"/>
+    <text class="t" x="49" y="294" font-size="13" text-anchor="middle" font-weight="700">EN</text>
+  </g>
+
+  <!-- Celular 3: Contato -->
+  <text class="t" x="1015" y="84" font-size="14" font-weight="700" text-anchor="middle">Contato</text>
+  <g transform="translate(840 96)">
+    <rect class="phone" width="350" height="760" rx="34"/>
+    <rect class="bar" x="2" y="22" width="346" height="54"/>
+    <line x1="2" y1="76" x2="348" y2="76" stroke="#d1d5db"/>
+    <text class="t" x="22" y="56" font-size="15" font-weight="700" font-family="monospace">&lt;JU /&gt;</text>
+    <rect class="outline" x="298" y="32" width="34" height="34" rx="8"/>
+    <rect x="306" y="41" width="18" height="3" fill="#6b7280"/>
+    <rect x="306" y="48" width="18" height="3" fill="#6b7280"/>
+    <rect x="306" y="55" width="18" height="3" fill="#6b7280"/>
+
+    <text class="t" x="22" y="118" font-size="22" font-weight="700">Contato</text>
+    <rect class="box" x="22" y="130" width="260" height="9" rx="4.5"/>
+
+    <rect class="outline" x="22" y="156" width="148" height="44" rx="10"/>
+    <circle class="box" cx="44" cy="178" r="10"/>
+    <text class="t" x="62" y="183" font-size="13" font-weight="700">E-mail</text>
+    <rect class="outline" x="180" y="156" width="148" height="44" rx="10"/>
+    <circle class="box" cx="202" cy="178" r="10"/>
+    <text class="t" x="220" y="183" font-size="13" font-weight="700">WhatsApp</text>
+    <rect class="outline" x="22" y="210" width="148" height="44" rx="10"/>
+    <circle class="box" cx="44" cy="232" r="10"/>
+    <text class="t" x="62" y="237" font-size="13" font-weight="700">LinkedIn</text>
+    <rect class="outline" x="180" y="210" width="148" height="44" rx="10"/>
+    <circle class="box" cx="202" cy="232" r="10"/>
+    <text class="t" x="220" y="237" font-size="13" font-weight="700">GitHub</text>
+
+    <rect class="outline" x="22" y="272" width="306" height="390" rx="12"/>
+    <text class="t" x="38" y="302" font-size="13" font-weight="700">Nome</text>
+    <rect class="input" x="38" y="310" width="274" height="40" rx="8"/>
+    <text class="t" x="38" y="376" font-size="13" font-weight="700">E-mail</text>
+    <rect class="input" x="38" y="384" width="274" height="40" rx="8"/>
+    <text class="t" x="38" y="450" font-size="13" font-weight="700">Mensagem</text>
+    <rect class="input" x="38" y="458" width="274" height="120" rx="8"/>
+    <rect x="38" y="596" width="274" height="44" rx="8" fill="#9ca3af"/>
+    <text x="54" y="623" font-size="14" font-weight="700" fill="#ffffff" font-family="Arial, Helvetica, sans-serif">Enviar mensagem</text>
+  </g>
+
+  <!-- Anotações -->
+  <rect class="note" x="40" y="866" width="350" height="28" rx="6"/>
+  <text class="nt" x="52" y="884">Abaixo de 800px o menu vira o botão ☰</text>
+  <rect class="note" x="440" y="866" width="350" height="28" rx="6"/>
+  <text class="nt" x="452" y="884">Escolher uma página fecha o menu</text>
+  <rect class="note" x="840" y="866" width="350" height="28" rx="6"/>
+  <text class="nt" x="852" y="884">Ícones em 2 colunas, formulário em 1 coluna</text>
+</svg>

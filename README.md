@@ -51,6 +51,8 @@
 - [Deploy](#-deploy)
 - [Estrutura de Pastas](#-estrutura-de-pastas)
 - [Demonstração](#-demonstração)
+  - [Wireframes (média fidelidade)](#-wireframes-média-fidelidade)
+  - [Aplicação Web](#-aplicação-web)
 - [Testes](#-testes)
 - [Documentações utilizadas](#-documentações-utilizadas)
 - [Autores](#-autores)
@@ -252,6 +254,7 @@ portfolio-react/
 │       └── deploy.yml          # ⚙️ Build e deploy automático no GitHub Pages
 ├── docs/
 │   ├── logo.svg                # 🏷️ Logo usado no README
+│   ├── wireframes/             # 🧩 Wireframes de média fidelidade das páginas
 │   └── screenshots/            # 🎥 Prints do site para a seção Demonstração
 ├── public/
 │   ├── favicon.svg             # Ícone da aba do navegador
@@ -284,6 +287,20 @@ portfolio-react/
 ---
 
 ## 🎥 Demonstração
+
+### 🧩 Wireframes (média fidelidade)
+
+Wireframes feitos antes da implementação, em escala de cinza, com o layout de cada página, os componentes e anotações de comportamento. Os arquivos ficam em [`docs/wireframes/`](docs/wireframes/).
+
+| Sobre Mim | Projetos |
+| :---: | :---: |
+| <img src="docs/wireframes/01-sobre-mim.svg" alt="Wireframe da página Sobre Mim" width="400px"> | <img src="docs/wireframes/02-projetos.svg" alt="Wireframe da página Projetos" width="400px"> |
+| **Experiências** | **Contato** |
+| <img src="docs/wireframes/03-experiencias.svg" alt="Wireframe da página Experiências" width="400px"> | <img src="docs/wireframes/04-contato.svg" alt="Wireframe da página Contato" width="400px"> |
+
+| Celular: Sobre Mim, menu aberto e Contato |
+| :---: |
+| <img src="docs/wireframes/05-mobile.svg" alt="Wireframes da versão para celular" width="820px"> |
 
 ### 🌐 Aplicação Web
 
