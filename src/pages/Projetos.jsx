@@ -31,7 +31,11 @@ export default function Projetos() {
 
             <article className="card project">
               <div className="project__media">
-                <img src={project.media} alt={t(project.mediaAlt)} loading="lazy" />
+                <img
+                  src={`${import.meta.env.BASE_URL}${project.media.replace(/^\//, '')}`}
+                  alt={t(project.mediaAlt)}
+                  loading="lazy"
+                />
               </div>
 
               <div className="project__body">
