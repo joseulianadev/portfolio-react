@@ -120,8 +120,8 @@ export const projects = [
     },
     technologies: [],
     repo: '',
-    media: '/projects/placeholder.svg',
-    mediaAlt: { pt: 'Tela do SportsLab', en: 'SportsLab screen' },
+    media: '/projects/sportslab.png',
+    mediaAlt: { pt: 'Tela de login do SportsLab', en: 'SportsLab login screen' },
   },
   {
     id: 'pedro-ivo-barber',
@@ -133,8 +133,8 @@ export const projects = [
     },
     technologies: [],
     repo: '',
-    media: '/projects/placeholder.svg',
-    mediaAlt: { pt: 'Tela do app de barbearia', en: 'Barbershop app screen' },
+    media: '/projects/pedro-ivo-barber.png',
+    mediaAlt: { pt: 'Tela de login do app de barbearia', en: 'Barbershop app login screen' },
   },
   {
     id: 'site-eduardo-escobar',
@@ -146,8 +146,8 @@ export const projects = [
     },
     technologies: [],
     repo: '',
-    media: '/projects/placeholder.svg',
-    mediaAlt: { pt: 'Tela do site Eduardo Escobar', en: 'Eduardo Escobar website screen' },
+    media: '/projects/site-eduardo-escobar.png',
+    mediaAlt: { pt: 'Página inicial do site Eduardo Escobar', en: 'Eduardo Escobar website home page' },
   },
   {
     id: 'alphasync',
