@@ -1,85 +1,202 @@
-# Portfólio Profissional
+---
 
-Site de portfólio pessoal com apresentação bilíngue (português e inglês), linha do tempo de projetos, experiências profissionais e página de contato com formulário de envio por e-mail.
+# 🏷️ Portfólio Profissional — Jose Uliana 👨‍💻
 
-## Status do Projeto
+> [!NOTE]
+> Site de portfólio pessoal, bilíngue (português e inglês), que reúne em um só lugar a trajetória, os projetos, as experiências e os canais de contato de um desenvolvedor front-end.
 
-Versão 1.0, publicada no GitHub Pages. Em evolução: faltam imagens finais de alguns projetos e a configuração do envio de e-mail, descritas abaixo.
+<table>
+  <tr>
+    <td width="800px">
+      <div align="justify">
+        Este <b>portfólio</b> foi desenvolvido em <b>React + Vite</b> como Trabalho Prático da disciplina de <i>Desenvolvimento e Integração de Aplicações Web</i>. O site apresenta uma <i>seção Sobre Mim em português e inglês</i>, uma <i>linha do tempo de projetos</i> com imagens das aplicações em funcionamento, uma <i>lista de experiências</i> e uma <i>página de contato</i> com ícones clicáveis e formulário que envia e-mail pelo <b>EmailJS</b>. O site é <b>responsivo</b>, tem <b>tema claro e escuro</b> automático e está publicado gratuitamente no <b>GitHub Pages</b>, com deploy automático a cada push.
+      </div>
+    </td>
+    <td>
+      <div>
+        <img src="docs/logo.svg" alt="Logo do Projeto" width="120px"/>
+      </div>
+    </td>
+  </tr>
+</table>
 
-## Índice
+---
 
-- [Links Úteis](#links-úteis)
-- [Sobre o Projeto](#sobre-o-projeto)
-- [Funcionalidades Principais](#funcionalidades-principais)
-- [Tecnologias Utilizadas](#tecnologias-utilizadas)
-- [Dependências](#dependências)
-- [Arquitetura](#arquitetura)
-- [Instalação e Execução](#instalação-e-execução)
-- [Deploy](#deploy)
-- [Estrutura de Pastas](#estrutura-de-pastas)
-- [Autor](#autor)
-- [Licença](#licença)
+## 🚧 Status do Projeto
 
-## Links Úteis
+[![Deploy no GitHub Pages](https://img.shields.io/github/actions/workflow/status/joseulianadev/portfolio-react/deploy.yml?branch=main&label=deploy)](https://github.com/joseulianadev/portfolio-react/actions/workflows/deploy.yml)
+[![Versão](https://img.shields.io/badge/Versão-v1.0.0-blue)](https://github.com/joseulianadev/portfolio-react)
+[![Licença](https://img.shields.io/badge/Licença-MIT-green)](#-licença)
 
-- **Site publicado:** https://joseulianadev.github.io/portfolio-react/
-- **Repositório:** https://github.com/joseulianadev/portfolio-react
+![React](https://img.shields.io/badge/React-19.3.1-007ec6?style=for-the-badge&logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-8.3.8-007ec6?style=for-the-badge&logo=vite&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-7.18.5-007ec6?style=for-the-badge&logo=reactrouter&logoColor=white)
+![React Hook Form](https://img.shields.io/badge/React_Hook_Form-7.92.0-007ec6?style=for-the-badge&logo=reacthookform&logoColor=white)
+![EmailJS](https://img.shields.io/badge/EmailJS-5.0.3-007ec6?style=for-the-badge&logo=maildotru&logoColor=white)
+![GitHub last commit](https://img.shields.io/github/last-commit/joseulianadev/portfolio-react?style=for-the-badge&logo=clockify)
 
-## Sobre o Projeto
+---
 
-O objetivo do site é apresentar, de forma moderna e acessível, a trajetória, as habilidades, os projetos e as formas de contato de um desenvolvedor front-end. O público são recrutadores, colegas e possíveis clientes.
+## 📚 Índice
+- [Links Úteis](#-links-úteis)
+- [Sobre o Projeto](#-sobre-o-projeto)
+- [Funcionalidades Principais](#-funcionalidades-principais)
+- [Tecnologias Utilizadas](#-tecnologias-utilizadas)
+- [Arquitetura](#-arquitetura)
+- [Instalação e Execução](#-instalação-e-execução)
+  - [Pré-requisitos](#pré-requisitos)
+  - [Variáveis de Ambiente](#-variáveis-de-ambiente)
+  - [Instalação de Dependências](#-instalação-de-dependências)
+  - [Como Executar a Aplicação](#-como-executar-a-aplicação)
+- [Deploy](#-deploy)
+- [Estrutura de Pastas](#-estrutura-de-pastas)
+- [Demonstração](#-demonstração)
+- [Testes](#-testes)
+- [Documentações utilizadas](#-documentações-utilizadas)
+- [Autores](#-autores)
+- [Contribuição](#-contribuição)
+- [Agradecimentos](#-agradecimentos)
+- [Licença](#-licença)
 
-## Funcionalidades Principais
+---
 
-- **Sobre Mim:** apresentação em português e inglês, com formação, áreas de interesse e objetivos profissionais. O idioma troca pelo botão do cabeçalho e a escolha fica salva no navegador.
-- **Projetos:** linha do tempo do mais antigo ao mais recente. Cada projeto mostra nome, descrição, tecnologias, link do repositório (quando existe) e imagem ou GIF do funcionamento.
-- **Experiências:** estágios, freelas, contribuições open source e eventos, com empresa, cargo, período e descrição. As mais recentes aparecem primeiro.
-- **Contato:** ícones clicáveis (e-mail, WhatsApp, LinkedIn, GitHub) e formulário com nome, e-mail e mensagem. Os campos são validados antes do envio.
-- **Responsividade:** layout adaptado a celular, tablet e desktop, com menu recolhível em telas pequenas.
-- **Acessibilidade básica:** rótulos em todos os campos, foco visível, link para pular o menu e respeito à preferência de movimento reduzido.
+## 🔗 Links Úteis
+* 🌐 **Demo Online:** [Acesse a Aplicação Web](https://joseulianadev.github.io/portfolio-react/)
+  > 💻 **Descrição:** Site em produção, hospedado gratuitamente no GitHub Pages.
+* 📦 **Repositório:** [github.com/joseulianadev/portfolio-react](https://github.com/joseulianadev/portfolio-react)
+  > 📚 **Descrição:** Código-fonte, histórico de commits e execuções do deploy (aba *Actions*).
 
-## Tecnologias Utilizadas
+---
 
-- **Front-end:** React 19 e Vite 8
-- **Roteamento:** React Router (`HashRouter`, para funcionar no GitHub Pages)
-- **Formulários:** React Hook Form
-- **E-mail:** EmailJS (`@emailjs/browser`)
-- **Ícones:** React Icons
-- **Estilo:** CSS puro com variáveis de cor, com tema claro e escuro
-- **Hospedagem:** GitHub Pages, com deploy automático por GitHub Actions
+## 📝 Sobre o Projeto
 
-## Dependências
+- **Por que ele existe:** para reunir em um único endereço público quem eu sou, o que já construí e como falar comigo, substituindo currículos soltos e links espalhados.
+- **Qual problema ele resolve:** recrutadores e clientes conseguem, em poucos cliques, ver os projetos rodando, as tecnologias usadas e entrar em contato direto pelo próprio site.
+- **Qual o contexto:** acadêmico, como Trabalho Prático 1 da disciplina de Desenvolvimento e Integração de Aplicações Web, e profissional, como portfólio de uso real.
+- **Onde ele pode ser utilizado:** em candidaturas a vagas e estágios, propostas de freela, perfis do LinkedIn e do GitHub.
 
-Dependências de produção:
+---
 
-| Pacote | Função |
-| --- | --- |
-| `react`, `react-dom` | Biblioteca de interface |
-| `react-router-dom` | Navegação entre as páginas |
-| `react-hook-form` | Controle e validação do formulário |
-| `@emailjs/browser` | Envio de e-mail pelo front-end |
-| `react-icons` | Ícones (GitHub, LinkedIn, WhatsApp, e-mail) |
+## ✨ Funcionalidades Principais
 
-Dependências de desenvolvimento: `vite`, `@vitejs/plugin-react`, `oxlint`, `@types/react` e `@types/react-dom`.
+- 🌐 **Internacionalização (i18n):** todo o conteúdo em português e inglês, com troca pelo botão do cabeçalho. A escolha fica salva no navegador.
+- 🗂️ **Linha do tempo de projetos:** projetos ordenados automaticamente do mais antigo ao mais recente, cada um com nome, descrição, tecnologias, link do repositório (quando público) e print da aplicação em funcionamento.
+- 💼 **Experiências organizadas:** empresa ou instituição, cargo ou atividade, período e descrição, das mais recentes para as mais antigas.
+- 📨 **Formulário de contato com envio de e-mail:** campos de nome, e-mail e mensagem, com validação antes do envio, integrados ao EmailJS.
+- 🔗 **Ícones clicáveis:** e-mail, WhatsApp, LinkedIn e GitHub.
+- 📱 **Design responsivo:** layout adaptado a celular, tablet e desktop, com menu recolhível em telas pequenas.
+- 🌓 **Tema claro e escuro:** segue automaticamente a preferência do sistema do visitante.
+- ♿ **Acessibilidade básica:** rótulos em todos os campos, foco visível, link para pular o menu e respeito à preferência de movimento reduzido.
 
-## Arquitetura
+---
 
-O projeto é um site estático (SPA) sem back-end próprio:
+## 🛠 Tecnologias Utilizadas
 
-1. O conteúdo (textos, projetos e experiências) fica em `src/data/content.js`, separado dos componentes.
-2. As páginas leem esses dados e escolhem a versão em português ou inglês pelo `LanguageContext`.
-3. O formulário envia a mensagem direto pelo EmailJS, sem servidor intermediário. Sem as chaves configuradas, ele abre o aplicativo de e-mail do visitante.
-4. O comando de build gera arquivos estáticos em `dist/`, que o GitHub Pages publica.
+As seguintes ferramentas, frameworks e bibliotecas foram utilizados na construção deste projeto. Recomenda-se o uso das versões listadas (ou superiores) para garantir a compatibilidade.
 
-## Instalação e Execução
+### 💻 Front-end
+
+* **Framework/Biblioteca:** React 19.3.1
+* **Linguagem:** JavaScript (ES2022+) com JSX
+* **Estilização:** CSS puro com variáveis de design (tokens de cor e tema claro/escuro)
+* **Gerenciamento de Estado:** Context API (idioma) e estado local dos componentes
+* **Roteamento:** React Router 7.18.5 (`HashRouter`)
+* **Formulários e validação:** React Hook Form 7.92.0
+* **Envio de e-mail:** EmailJS (`@emailjs/browser` 5.0.3)
+* **Ícones:** React Icons 5.7.0
+* **Build Tool:** Vite 8.3.8
+* **Linter:** oxlint
+
+### 🖥️ Back-end
+
+* **Não se aplica.** O site é estático e não tem servidor próprio. O envio de e-mail é feito diretamente do navegador pelo serviço EmailJS.
+
+### ⚙️ Infraestrutura & DevOps
+
+* **Cloud:** GitHub Pages (hospedagem gratuita)
+* **CI/CD:** GitHub Actions (build e deploy automático a cada push na branch `main`)
+* **Segredos:** GitHub Actions Secrets (chaves do EmailJS)
+
+### 📦 Dependências
+
+| Pacote | Versão | Tipo | Função |
+| --- | --- | --- | --- |
+| `react` | 19.3.1 | produção | Biblioteca de interface |
+| `react-dom` | 19.3.1 | produção | Renderização do React no navegador |
+| `react-router-dom` | 7.18.5 | produção | Navegação entre as páginas |
+| `react-hook-form` | 7.92.0 | produção | Controle e validação do formulário |
+| `@emailjs/browser` | 5.0.3 | produção | Envio de e-mail pelo front-end |
+| `react-icons` | 5.7.0 | produção | Ícones de e-mail, WhatsApp, LinkedIn e GitHub |
+| `vite` | 8.3.8 | desenvolvimento | Servidor de desenvolvimento e build |
+| `@vitejs/plugin-react` | 6.1.2 | desenvolvimento | Suporte a React e JSX no Vite |
+| `oxlint` | 1.90.0 | desenvolvimento | Análise estática do código |
+| `@types/react`, `@types/react-dom` | 19.3.0 | desenvolvimento | Tipos para o editor |
+
+---
+
+## 🏗 Arquitetura
+
+O projeto é uma **SPA (Single Page Application)** estática, organizada em camadas simples:
+
+```
+Navegador
+   │
+   ├── main.jsx ──► HashRouter + LanguageProvider (idioma PT/EN)
+   │                    │
+   │                    └── App.jsx ──► Header · <Rotas> · Footer
+   │                                      │
+   │        ┌───────────────┬─────────────┼──────────────┬───────────────┐
+   │      Sobre          Projetos     Experiencias       Contato
+   │        └───────────────┴─────────────┴──────────────┘     │
+   │                         │                                 │
+   │                 src/data/content.js                 ContactForm
+   │             (textos, projetos, experiências)              │
+   │                                                    EmailJS (API externa)
+   │                                                           │
+   └───────────────────────────────────────────────────► E-mail do autor
+```
+
+1. **Dados separados da interface:** todo o conteúdo fica em `src/data/content.js`, com cada texto em `{ pt, en }`. Para atualizar o portfólio, basta editar esse arquivo.
+2. **Idioma global:** o `LanguageContext` guarda o idioma atual e oferece a função `t()`, que escolhe a versão certa de cada texto.
+3. **Roteamento por hash:** o `HashRouter` gera endereços como `/#/projetos`, que funcionam no GitHub Pages sem configuração extra no servidor.
+4. **Formulário:** o `ContactForm` valida os campos com React Hook Form e envia pelo EmailJS. Sem as chaves configuradas, ele abre o aplicativo de e-mail do visitante.
+5. **Build estático:** o Vite gera a pasta `dist/`, publicada pelo GitHub Actions no GitHub Pages.
+
+---
+
+## 🔧 Instalação e Execução
 
 ### Pré-requisitos
 
-- Node.js 20 ou superior (testado com Node 24)
-- npm (vem com o Node.js)
-- Git
+* **Node.js:** versão 20 ou superior (testado com Node 24)
+* **npm:** instalado junto com o Node.js
+* **Git:** para clonar o repositório
 
-### Instalação de Dependências
+### 🔑 Variáveis de Ambiente
+
+#### Front-end (React, Vite)
+
+O formulário de contato usa três variáveis do EmailJS. Para rodar localmente, crie um arquivo `.env` na raiz do projeto. Ele está no `.gitignore` e não vai para o GitHub.
+
+| Variável | Descrição | Onde encontrar no EmailJS |
+| --- | --- | --- |
+| `VITE_EMAILJS_SERVICE_ID` | ID do serviço de e-mail conectado | *Email Services* |
+| `VITE_EMAILJS_TEMPLATE_ID` | ID do template da mensagem | *Email Templates → Settings* |
+| `VITE_EMAILJS_PUBLIC_KEY` | Chave pública da conta | *Account → API keys* |
+
+```bash
+VITE_EMAILJS_SERVICE_ID=service_xxxxxxx
+VITE_EMAILJS_TEMPLATE_ID=template_xxxxxxx
+VITE_EMAILJS_PUBLIC_KEY=xxxxxxxxxxxxxxxx
+```
+
+O template do EmailJS precisa usar as variáveis `{{from_name}}`, `{{reply_to}}` e `{{message}}`.
+
+#### Variáveis no GitHub Pages
+
+No site publicado, as mesmas três variáveis ficam em *Settings → Secrets and variables → Actions* do repositório, com os mesmos nomes. O workflow de deploy passa esses valores para o build.
+
+### 📦 Instalação de Dependências
 
 ```bash
 git clone https://github.com/joseulianadev/portfolio-react.git
@@ -87,7 +204,7 @@ cd portfolio-react
 npm install
 ```
 
-### Como Executar Localmente
+### ⚡ Como Executar a Aplicação
 
 ```bash
 npm run dev
@@ -99,70 +216,137 @@ Outros comandos:
 
 ```bash
 npm run build     # gera a versão de produção em dist/
-npm run preview   # visualiza o build localmente
+npm run preview   # serve o build localmente para conferência
 npm run lint      # verifica o código com oxlint
 ```
 
-### Variáveis de Ambiente (envio de e-mail)
+> [!NOTE]
+> Banco de dados e Docker não se aplicam a este projeto, que é um site estático sem back-end.
 
-O formulário usa três variáveis do EmailJS. Para rodar localmente, crie um arquivo `.env` na raiz do projeto (ele não vai para o GitHub):
+---
 
-```bash
-VITE_EMAILJS_SERVICE_ID=service_xxxxxxx
-VITE_EMAILJS_TEMPLATE_ID=template_xxxxxxx
-VITE_EMAILJS_PUBLIC_KEY=xxxxxxxxxxxxxxxx
-```
+## 🚀 Deploy
 
-| Variável | Onde encontrar no EmailJS |
-| --- | --- |
-| `VITE_EMAILJS_SERVICE_ID` | Em *Email Services*, ID do serviço conectado |
-| `VITE_EMAILJS_TEMPLATE_ID` | Em *Email Templates*, aba *Settings* do template |
-| `VITE_EMAILJS_PUBLIC_KEY` | Em *Account → API keys* |
+O deploy é automático, pelo workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). A cada push na branch `main`, o GitHub Actions:
 
-O template precisa usar as variáveis `{{from_name}}`, `{{reply_to}}` e `{{message}}`.
+1. instala as dependências com `npm ci`;
+2. gera o build com `npm run build`, usando as chaves do EmailJS guardadas nos segredos do repositório;
+3. publica a pasta `dist/` no GitHub Pages.
 
-## Deploy
-
-O site é publicado no **GitHub Pages** com o workflow `.github/workflows/deploy.yml`. A cada push na branch `main`, o GitHub Actions instala as dependências, gera o build e publica a pasta `dist/`.
-
-Para configurar a publicação em um repositório novo:
+Para publicar em outro repositório:
 
 1. Em *Settings → Pages*, escolha **GitHub Actions** como fonte.
-2. Em *Settings → Secrets and variables → Actions*, crie os três segredos com os mesmos nomes das variáveis (`VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID` e `VITE_EMAILJS_PUBLIC_KEY`). O workflow passa esses valores para o build.
+2. Em *Settings → Secrets and variables → Actions*, crie os segredos `VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID` e `VITE_EMAILJS_PUBLIC_KEY`.
 3. Faça um push na `main` e acompanhe a execução na aba *Actions*.
 
-O site fica em `https://<usuario>.github.io/<nome-do-repositorio>/`. Como o roteamento usa `HashRouter`, as páginas têm endereços com `#`, por exemplo `/#/projetos`, e recarregar a página não gera erro 404.
+O site fica em `https://<usuario>.github.io/<nome-do-repositorio>/`. O `vite.config.js` usa `base: './'`, então os arquivos funcionam em qualquer subpasta.
 
-## Estrutura de Pastas
+---
+
+## 📂 Estrutura de Pastas
 
 ```
 portfolio-react/
 ├── .github/
 │   └── workflows/
-│       └── deploy.yml       # Build e deploy automático no GitHub Pages
+│       └── deploy.yml          # ⚙️ Build e deploy automático no GitHub Pages
+├── docs/
+│   ├── logo.svg                # 🏷️ Logo usado no README
+│   └── screenshots/            # 🎥 Prints do site para a seção Demonstração
 ├── public/
-│   └── projects/            # Prints e GIFs dos projetos
+│   ├── favicon.svg             # Ícone da aba do navegador
+│   └── projects/               # 🖼️ Prints dos projetos exibidos na timeline
 ├── src/
-│   ├── components/          # Header, Footer e ContactForm
-│   ├── context/             # LanguageContext (idioma PT/EN)
+│   ├── components/
+│   │   ├── ContactForm.jsx     # 📨 Formulário com validação e envio pelo EmailJS
+│   │   ├── Footer.jsx          # Rodapé com links sociais
+│   │   └── Header.jsx          # Menu de navegação e troca de idioma
+│   ├── context/
+│   │   └── LanguageContext.jsx # 🌐 Idioma atual (PT/EN) e função t()
 │   ├── data/
-│   │   └── content.js       # Textos, projetos e experiências
-│   ├── pages/               # Sobre, Projetos, Experiencias e Contato
-│   ├── App.jsx              # Rotas e layout principal
-│   ├── App.css              # Estilos de componentes e layout
-│   ├── index.css            # Tokens de cor e estilos globais
-│   └── main.jsx             # Ponto de entrada
+│   │   └── content.js          # 📝 Textos, projetos e experiências
+│   ├── pages/
+│   │   ├── Sobre.jsx           # Sobre Mim
+│   │   ├── Projetos.jsx        # Linha do tempo de projetos
+│   │   ├── Experiencias.jsx    # Experiências
+│   │   └── Contato.jsx         # Contato
+│   ├── App.jsx                 # Rotas e layout principal
+│   ├── App.css                 # Estilos de componentes e layout
+│   ├── index.css               # 🎨 Tokens de cor, tema e estilos globais
+│   └── main.jsx                # Ponto de entrada
 ├── index.html
-├── vite.config.js           # Configuração do Vite (base relativa)
-├── vercel.json              # Regras de rota, caso o site seja hospedado na Vercel
+├── vite.config.js              # Configuração do Vite
+├── vercel.json                 # Regras de rota, caso o site seja hospedado na Vercel
+├── LICENSE
 └── package.json
 ```
 
-## Autor
+---
 
-**Jose Uliana**
-GitHub: [joseulianadev](https://github.com/joseulianadev) · LinkedIn: [joseuliana](https://www.linkedin.com/in/joseuliana)
+## 🎥 Demonstração
 
-## Licença
+### 🌐 Aplicação Web
 
-Projeto acadêmico e de uso pessoal. Não há licença de código aberto definida.
+| Tela | Captura de Tela |
+| :---: | :---: |
+| **Sobre Mim** | **Projetos** |
+| <img src="docs/screenshots/sobre.png" alt="Página Sobre Mim" width="400px"> | <img src="docs/screenshots/projetos.png" alt="Página Projetos" width="400px"> |
+| **Experiências** | **Contato** |
+| <img src="docs/screenshots/experiencias.png" alt="Página Experiências" width="400px"> | <img src="docs/screenshots/contato.png" alt="Página Contato" width="400px"> |
+
+---
+
+## 🧪 Testes
+
+O projeto não tem testes automatizados. A verificação é feita por:
+
+```bash
+npm run lint    # análise estática com oxlint
+npm run build   # garante que o projeto compila sem erros
+```
+
+O build também roda no GitHub Actions a cada push, antes de cada deploy.
+
+---
+
+## 🔗 Documentações utilizadas
+
+* 📖 **Biblioteca (Front-end):** [Documentação Oficial do **React**](https://react.dev/reference/react)
+* 📖 **Build Tool:** [Guia de Configuração do **Vite**](https://vite.dev/config/)
+* 📖 **Roteamento:** [Documentação do **React Router**](https://reactrouter.com/)
+* 📖 **Formulários:** [Documentação do **React Hook Form**](https://react-hook-form.com/)
+* 📖 **E-mail:** [Documentação do **EmailJS**](https://www.emailjs.com/docs/)
+* 📖 **Hospedagem:** [Documentação do **GitHub Pages**](https://docs.github.com/pages)
+* 📖 **Deploy:** [Publicar no GitHub Pages com **GitHub Actions**](https://docs.github.com/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+
+---
+
+## 👥 Autores
+
+| 👤 Nome | 🖼️ Foto | :octocat: GitHub | 💼 LinkedIn | 📤 Gmail |
+|---------|----------|-----------------|-------------|-----------|
+| Jose Uliana | <div align="center"><img src="https://github.com/joseulianadev.png" width="70px" height="70px"></div> | <div align="center"><a href="https://github.com/joseulianadev"><img src="https://joaopauloaramuni.github.io/image/github6.png" width="50px" height="50px"></a></div> | <div align="center"><a href="https://www.linkedin.com/in/joseuliana"><img src="https://joaopauloaramuni.github.io/image/linkedin2.png" width="50px" height="50px"></a></div> | <div align="center"><a href="mailto:ulianajose@gmail.com"><img src="https://joaopauloaramuni.github.io/image/gmail3.png" width="50px" height="50px"></a></div> |
+
+---
+
+## 🤝 Contribuição
+
+1. Faça um `fork` do projeto.
+2. Crie uma branch para sua alteração (`git checkout -b feature/minha-alteracao`).
+3. Faça o commit das mudanças (`git commit -m 'feat: adiciona nova seção'`), seguindo o padrão [Conventional Commits](https://www.conventionalcommits.org/pt-br/v1.0.0/).
+4. Faça o `push` para a branch (`git push origin feature/minha-alteracao`).
+5. Abra um **Pull Request (PR)**.
+
+---
+
+## 🙏 Agradecimentos
+
+* [**Prof. Dr. João Paulo Aramuni**](https://github.com/joaopauloaramuni) — pela proposta do trabalho e pelo template de README usado neste repositório.
+
+---
+
+## 📄 Licença
+
+Este projeto é distribuído sob a **[Licença MIT](LICENSE)**.
+
+---
