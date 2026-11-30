@@ -19,7 +19,7 @@ export default function Header() {
     <header className="header">
       <div className="header__inner container">
         <NavLink to="/sobre" className="brand" onClick={closeMenu}>
-          &lt;SN /&gt;
+          &lt;JU /&gt;
         </NavLink>
 
         <button

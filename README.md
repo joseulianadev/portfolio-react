@@ -160,7 +160,7 @@ portfolio-react/
 
 ## Autor
 
-**Seu Nome**
+**Jose Uliana**
 GitHub: [joseulianadev](https://github.com/joseulianadev) · LinkedIn: [joseuliana](https://www.linkedin.com/in/joseuliana)
 
 ## Licença

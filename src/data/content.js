@@ -5,8 +5,8 @@
 // =============================================================
 
 export const profile = {
-  name: 'Seu Nome',
-  initials: 'SN',
+  name: 'Jose Uliana',
+  initials: 'JU',
   role: {
     pt: 'Desenvolvedor(a) Front-end em formação',
     en: 'Front-end Developer in training',
