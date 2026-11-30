@@ -325,7 +325,7 @@ O build também roda no GitHub Actions a cada push, antes de cada deploy.
 
 | 👤 Nome | 🖼️ Foto | :octocat: GitHub | 💼 LinkedIn | 📤 Gmail |
 |---------|----------|-----------------|-------------|-----------|
-| Jose Uliana | <div align="center"><img src="https://github.com/joseulianadev.png" width="70px" height="70px"></div> | <div align="center"><a href="https://github.com/joseulianadev"><img src="https://joaopauloaramuni.github.io/image/github6.png" width="50px" height="50px"></a></div> | <div align="center"><a href="https://www.linkedin.com/in/joseuliana"><img src="https://joaopauloaramuni.github.io/image/linkedin2.png" width="50px" height="50px"></a></div> | <div align="center"><a href="mailto:ulianajose@gmail.com"><img src="https://joaopauloaramuni.github.io/image/gmail3.png" width="50px" height="50px"></a></div> |
+| Jose Uliana | <div align="center"><img src="https://github.com/joseulianadev.png" width="70px" height="70px"></div> | <div align="center"><a href="https://github.com/joseulianadev"><img src="https://joaopauloaramuni.github.io/image/github6.png" width="50px" height="50px"></a></div> | <div align="center"><a href="https://www.linkedin.com/in/joseuliana"><img src="https://joaopauloaramuni.github.io/image/linkedin2.png" width="50px" height="50px"></a></div> | <div align="center"><a href="mailto:ulianajosee@gmail.com"><img src="https://joaopauloaramuni.github.io/image/gmail3.png" width="50px" height="50px"></a></div> |
 
 ---
 

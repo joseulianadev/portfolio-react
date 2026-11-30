@@ -1,49 +1,49 @@
 // =============================================================
 // CONTEÚDO DO PORTFÓLIO
-// Troque os textos de exemplo pelos seus dados reais.
 // Campos com { pt, en } têm a versão em português e inglês.
 // =============================================================
 
 export const profile = {
   name: 'Jose Uliana',
   initials: 'JU',
+  photo: '/profile.jpg',
   role: {
-    pt: 'Desenvolvedor(a) Front-end em formação',
-    en: 'Front-end Developer in training',
+    pt: 'Desenvolvedor de Software em formação',
+    en: 'Software Developer in training',
   },
-  email: 'ulianajose@gmail.com',
+  email: 'ulianajosee@gmail.com',
   // Número no formato internacional, somente dígitos (ex.: 5511999999999)
   whatsapp: '5531999646327',
   linkedin: 'https://www.linkedin.com/in/joseuliana',
   github: 'https://github.com/joseulianadev',
-  location: { pt: 'Brasil', en: 'Brazil' },
+  location: { pt: 'Belo Horizonte, MG — Brasil', en: 'Belo Horizonte, MG — Brazil' },
 }
 
 export const about = {
   intro: {
     pt: [
-      'Sou estudante de Desenvolvimento e Integração de Aplicações Web, com foco em criar interfaces modernas, acessíveis e bem organizadas.',
-      'Gosto de transformar ideias em produtos funcionais, desde o planejamento e os wireframes até o deploy em nuvem.',
+      'Sou estudante de Engenharia de Software na PUC Minas, no 2º período, com conclusão prevista para 2029. Comecei a programar resolvendo problemas de pessoas perto de mim, e foi assim que o código deixou de ser exercício e virou trabalho.',
+      'Mantenho a AlphaSync, minha marca de desenvolvimento freelancer, onde atendo clientes do começo ao fim: entendo o processo, levanto requisitos, desenho a solução, desenvolvo, testo, publico e cuido da manutenção. Já entreguei um PWA de gestão de operações usado por uma empresa de ambulâncias, um sistema de agenda para barbearia e um aplicativo de gestão esportiva.',
+      'Trabalho com JavaScript e Python, no front-end, no back-end ou full-stack. Falo português nativo e inglês intermediário.',
     ],
     en: [
-      'I am a student of Web Application Development and Integration, focused on building modern, accessible and well-organized interfaces.',
-      'I enjoy turning ideas into working products, from planning and wireframes to cloud deployment.',
+      "I'm a Software Engineering student at PUC Minas, in my 2nd semester, expected to graduate in 2029. I started programming by solving problems for people close to me, and that is how code stopped being an exercise and became work.",
+      'I run AlphaSync, my freelance development brand, where I handle clients from start to finish: I learn their process, gather requirements, design the solution, build, test, deploy and maintain it. I have delivered an operations management PWA used by an ambulance company, a booking system for a barbershop and a sports management app.',
+      'I work with JavaScript and Python, on the front end, the back end or full stack. I speak native Portuguese and intermediate English.',
     ],
   },
   interests: {
-    pt: ['Front-end', 'React', 'UX/UI', 'Acessibilidade', 'Open source'],
-    en: ['Front-end', 'React', 'UX/UI', 'Accessibility', 'Open source'],
+    pt: ['Aplicações web', 'PWA', 'Automação com Python', 'Front-end', 'Back-end'],
+    en: ['Web applications', 'PWA', 'Python automation', 'Front end', 'Back end'],
   },
   goals: {
-    pt: 'Atuar como desenvolvedor(a) front-end, criando produtos digitais com qualidade, e seguir contribuindo com projetos open source.',
-    en: 'Work as a front-end developer, building high-quality digital products, and keep contributing to open source projects.',
+    pt: 'Conseguir um estágio em desenvolvimento, em Belo Horizonte ou remoto, onde eu possa somar entregando código de verdade e aprender perto de pessoas mais experientes.',
+    en: 'Land a development internship, in Belo Horizonte or remote, where I can contribute by shipping real code and learn alongside more experienced people.',
   },
 }
 
 // Projetos: a ordem aqui não importa; a página ordena do mais antigo ao mais recente.
-// Importados da "Central do José" (projetos do hub).
-// date = data do último commit (não é a data de início): troque pela data real se quiser.
-// technologies e repo não existem na Central: preencha à mão. Campos vazios não aparecem no site.
+// Campos vazios (technologies, repo) não aparecem no site.
 export const projects = [
   {
     id: 'sportslab',
@@ -53,7 +53,7 @@ export const projects = [
       pt: 'Sistema de gestão para personal trainers e clínicas: alunos, treinos, avaliações físicas, fisioterapia, agendamentos, check-in por QR Code e notificações push. Inclui hardware próprio (estação e firmware).',
       en: 'Management system for personal trainers and clinics: students, workouts, physical assessments, physiotherapy, bookings, QR Code check-in and push notifications. Includes its own hardware (station and firmware).',
     },
-    technologies: [],
+    technologies: ['React 19', 'Vite', 'Supabase', 'PWA'],
     repo: '',
     media: '/projects/sportslab.png',
     mediaAlt: { pt: 'Tela de login do SportsLab', en: 'SportsLab login screen' },
@@ -66,7 +66,7 @@ export const projects = [
       pt: 'App de barbearia: o cliente agenda e o barbeiro ou administrador gerencia. PWA mobile-first.',
       en: 'Barbershop app: clients book appointments and the barber or admin manages them. Mobile-first PWA.',
     },
-    technologies: [],
+    technologies: ['JavaScript', 'HTML', 'CSS', 'Python', 'PWA'],
     repo: '',
     media: '/projects/pedro-ivo-barber.png',
     mediaAlt: { pt: 'Tela de login do app de barbearia', en: 'Barbershop app login screen' },
@@ -86,28 +86,42 @@ export const projects = [
   },
 ]
 
-// Experiências: começo e fim em AAAA-MM. "end: null" significa atual.
+// Experiências: começo e fim em AAAA-MM ou AAAA. "end: null" significa atual.
+// "period" substitui as datas quando o período não é exato (ex.: curso em andamento).
 export const experiences = [
   {
-    id: 'exp-1',
-    company: 'Nome da Empresa / Instituição',
-    role: { pt: 'Estagiário(a) de Desenvolvimento', en: 'Development Intern' },
-    start: '2025-02',
-    end: '2025-12',
+    id: 'alphasync',
+    company: 'AlphaSync',
+    role: { pt: 'Desenvolvedor Web Freelancer', en: 'Freelance Web Developer' },
+    start: '2026-02',
+    end: null,
     description: {
-      pt: 'Manutenção de telas em React, correção de bugs e participação em revisões de código.',
-      en: 'Maintained React screens, fixed bugs and took part in code reviews.',
+      pt: 'Minha marca de desenvolvimento freelancer, com clientes reais nas áreas de saúde, esporte e serviços. Faço o levantamento de requisitos direto com o cliente, desenvolvo aplicações web e PWA, conduzo o projeto do primeiro contato ao deploy e mantenho o que está em produção.',
+      en: 'My freelance development brand, serving real clients in healthcare, sports and services. I gather requirements directly with clients, build web apps and PWAs, run each project from first contact to deployment and maintain what is in production.',
     },
   },
   {
-    id: 'exp-2',
-    company: 'Projeto Open Source (exemplo)',
-    role: { pt: 'Contribuidor(a)', en: 'Contributor' },
-    start: '2025-08',
-    end: null,
+    id: 'puc-minas',
+    company: 'PUC Minas',
+    role: { pt: 'Bacharelado em Engenharia de Software', en: "Bachelor's in Software Engineering" },
+    start: '2026',
+    end: '2029',
+    period: { pt: '2026 – 2029 (previsão)', en: '2026 – 2029 (expected)' },
     description: {
-      pt: 'Envio de correções de documentação e pequenas melhorias de acessibilidade.',
-      en: 'Submitted documentation fixes and small accessibility improvements.',
+      pt: 'Em andamento, no 2º período. Disciplinas atuais: Programação Modular, Interação Humano-Computador e Desenvolvimento de Aplicações Web, além de um trabalho interdisciplinar com um app web feito do zero.',
+      en: 'In progress, 2nd semester. Current courses: Modular Programming, Human-Computer Interaction and Web Application Development, plus an interdisciplinary project building a web app from scratch.',
+    },
+  },
+  {
+    id: 'curso-ingles',
+    company: { pt: 'Curso de Inglês', en: 'English Course' },
+    role: { pt: 'Nível Fluency 1', en: 'Fluency 1 level' },
+    start: '',
+    end: null,
+    period: { pt: 'Em curso', en: 'Ongoing' },
+    description: {
+      pt: 'Inglês intermediário, em evolução.',
+      en: 'Intermediate English, improving.',
     },
   },
 ]
@@ -132,8 +146,8 @@ export const ui = {
   repoLabel: { pt: 'Ver repositório', en: 'View repository' },
   experiencesTitle: { pt: 'Experiências', en: 'Experience' },
   experiencesSubtitle: {
-    pt: 'Estágios, freelas, projetos open source e eventos.',
-    en: 'Internships, freelance work, open source projects and events.',
+    pt: 'Trabalho, formação e cursos.',
+    en: 'Work, education and courses.',
   },
   present: { pt: 'Atual', en: 'Present' },
   contactTitle: { pt: 'Contato', en: 'Contact' },

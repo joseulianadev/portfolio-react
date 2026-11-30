@@ -7,9 +7,19 @@ export default function Sobre() {
   return (
     <>
       <section className="hero container">
-        <div className="hero__avatar" aria-hidden="true">
-          {profile.initials}
-        </div>
+        {profile.photo ? (
+          <img
+            className="hero__avatar hero__avatar--photo"
+            src={`${import.meta.env.BASE_URL}${profile.photo.replace(/^\//, '')}`}
+            alt={t({ pt: `Foto de ${profile.name}`, en: `Photo of ${profile.name}` })}
+            width="120"
+            height="120"
+          />
+        ) : (
+          <div className="hero__avatar" aria-hidden="true">
+            {profile.initials}
+          </div>
+        )}
         <div>
           <p className="eyebrow">{t(profile.location)}</p>
           <h1>{profile.name}</h1>

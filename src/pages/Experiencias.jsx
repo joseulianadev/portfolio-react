@@ -3,6 +3,7 @@ import { experiences, ui } from '../data/content.js'
 
 // "2025-02" -> "02/2025" (pt) ou "Feb 2025" (en)
 function formatMonth(yearMonth, lang) {
+  if (!yearMonth.includes('-')) return yearMonth // só o ano, ex.: "2026"
   const [year, month] = yearMonth.split('-').map(Number)
   return new Date(year, month - 1, 1).toLocaleDateString(lang === 'en' ? 'en-US' : 'pt-BR', {
     month: 'short',
@@ -29,12 +30,22 @@ export default function Experiencias() {
             <div className="experience__header">
               <div>
                 <h2>{t(exp.role)}</h2>
-                <p className="experience__company">{exp.company}</p>
+                <p className="experience__company">{t(exp.company)}</p>
               </div>
               <p className="experience__period">
-                <time dateTime={exp.start}>{formatMonth(exp.start, lang)}</time>
-                {' – '}
-                {exp.end ? <time dateTime={exp.end}>{formatMonth(exp.end, lang)}</time> : t(ui.present)}
+                {exp.period ? (
+                  t(exp.period)
+                ) : (
+                  <>
+                    <time dateTime={exp.start}>{formatMonth(exp.start, lang)}</time>
+                    {' – '}
+                    {exp.end ? (
+                      <time dateTime={exp.end}>{formatMonth(exp.end, lang)}</time>
+                    ) : (
+                      t(ui.present)
+                    )}
+                  </>
+                )}
               </p>
             </div>
             <p>{t(exp.description)}</p>
