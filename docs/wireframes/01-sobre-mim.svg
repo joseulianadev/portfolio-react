@@ -1,95 +1,83 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 900" width="1240" height="900">
-  <style>
-    .t { font-family: Arial, Helvetica, sans-serif; fill: #374151; }
-    .muted { fill: #6b7280; }
-    .frame { fill: #ffffff; stroke: #9ca3af; stroke-width: 2; }
-    .bar { fill: #f3f4f6; }
-    .box { fill: #e5e7eb; }
-    .outline { fill: none; stroke: #9ca3af; stroke-width: 1.5; }
-    .sel { fill: #d1d5db; }
-    .note { fill: #fef3c7; stroke: #d97706; stroke-width: 1.2; }
-    .nt { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #92400e; }
-    .dash { fill: none; stroke: #d97706; stroke-width: 1.2; stroke-dasharray: 4 3; }
-  </style>
   <rect width="1240" height="900" fill="#f9fafb"/>
-  <text class="t" x="20" y="28" font-size="16" font-weight="700">Wireframe 1 — Sobre Mim (desktop)</text>
-  <text class="t muted" x="20" y="48" font-size="12">Média fidelidade · escala de cinza · largura de referência 1200px</text>
+  <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="20" y="28" font-size="16" font-weight="700">Wireframe 1 — Sobre Mim (desktop)</text>
+  <text font-family="Arial, Helvetica, sans-serif" fill="#6b7280" x="20" y="48" font-size="12">Média fidelidade · escala de cinza · largura de referência 1200px</text>
 
   <g transform="translate(20 64)">
-    <rect class="frame" width="1200" height="820" rx="6"/>
+    <rect fill="#ffffff" stroke="#9ca3af" stroke-width="2" width="1200" height="820" rx="6"/>
     <!-- Cabeçalho -->
-    <rect class="bar" x="1" y="1" width="1198" height="63"/>
+    <rect fill="#f3f4f6" x="1" y="1" width="1198" height="63"/>
     <line x1="0" y1="64" x2="1200" y2="64" stroke="#d1d5db"/>
-    <text class="t" x="60" y="40" font-size="18" font-weight="700" font-family="monospace">&lt;JU /&gt;</text>
-    <rect class="sel" x="662" y="16" width="112" height="32" rx="8"/>
-    <text class="t" x="718" y="37" font-size="15" text-anchor="middle" font-weight="700">Sobre Mim</text>
-    <text class="t" x="822" y="37" font-size="15" text-anchor="middle">Projetos</text>
-    <text class="t" x="935" y="37" font-size="15" text-anchor="middle">Experiências</text>
-    <text class="t" x="1043" y="37" font-size="15" text-anchor="middle">Contato</text>
-    <rect class="outline" x="1090" y="16" width="50" height="32" rx="16"/>
-    <text class="t" x="1115" y="37" font-size="13" text-anchor="middle" font-weight="700">EN</text>
+    <text fill="#374151" x="60" y="40" font-size="18" font-weight="700" font-family="monospace">&lt;JU /&gt;</text>
+    <rect fill="#d1d5db" x="662" y="16" width="112" height="32" rx="8"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="718" y="37" font-size="15" text-anchor="middle" font-weight="700">Sobre Mim</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="822" y="37" font-size="15" text-anchor="middle">Projetos</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="935" y="37" font-size="15" text-anchor="middle">Experiências</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="1043" y="37" font-size="15" text-anchor="middle">Contato</text>
+    <rect fill="none" stroke="#9ca3af" stroke-width="1.5" x="1090" y="16" width="50" height="32" rx="16"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="1115" y="37" font-size="13" text-anchor="middle" font-weight="700">EN</text>
 
     <!-- Hero -->
-    <circle class="box" cx="120" cy="170" r="60"/>
-    <circle class="outline" cx="120" cy="170" r="60"/>
+    <circle fill="#e5e7eb" cx="120" cy="170" r="60"/>
+    <circle fill="none" stroke="#9ca3af" stroke-width="1.5" cx="120" cy="170" r="60"/>
     <line x1="78" y1="128" x2="162" y2="212" stroke="#9ca3af"/>
     <line x1="162" y1="128" x2="78" y2="212" stroke="#9ca3af"/>
-    <text class="t muted" x="120" y="250" font-size="11" text-anchor="middle">Foto de perfil</text>
-    <text class="t muted" x="210" y="138" font-size="12" letter-spacing="1">BELO HORIZONTE, MG — BRASIL</text>
-    <text class="t" x="210" y="182" font-size="38" font-weight="700">Jose Uliana</text>
-    <text class="t muted" x="210" y="212" font-size="17">Desenvolvedor de Software em formação</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#6b7280" x="120" y="250" font-size="11" text-anchor="middle">Foto de perfil</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#6b7280" x="210" y="138" font-size="12" letter-spacing="1">BELO HORIZONTE, MG — BRASIL</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="210" y="182" font-size="38" font-weight="700">Jose Uliana</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#6b7280" x="210" y="212" font-size="17">Desenvolvedor de Software em formação</text>
 
     <!-- Texto Sobre Mim -->
-    <text class="t" x="60" y="300" font-size="28" font-weight="700">Sobre Mim</text>
-    <rect class="box" x="60" y="318" width="620" height="10" rx="5"/>
-    <rect class="box" x="60" y="336" width="600" height="10" rx="5"/>
-    <rect class="box" x="60" y="354" width="420" height="10" rx="5"/>
-    <rect class="box" x="60" y="384" width="620" height="10" rx="5"/>
-    <rect class="box" x="60" y="402" width="610" height="10" rx="5"/>
-    <rect class="box" x="60" y="420" width="590" height="10" rx="5"/>
-    <rect class="box" x="60" y="438" width="300" height="10" rx="5"/>
-    <rect class="box" x="60" y="468" width="610" height="10" rx="5"/>
-    <rect class="box" x="60" y="486" width="260" height="10" rx="5"/>
-    <text class="t muted" x="700" y="327" font-size="11">Formação, atuação e trajetória (PT ou EN)</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="60" y="300" font-size="28" font-weight="700">Sobre Mim</text>
+    <rect fill="#e5e7eb" x="60" y="318" width="620" height="10" rx="5"/>
+    <rect fill="#e5e7eb" x="60" y="336" width="600" height="10" rx="5"/>
+    <rect fill="#e5e7eb" x="60" y="354" width="420" height="10" rx="5"/>
+    <rect fill="#e5e7eb" x="60" y="384" width="620" height="10" rx="5"/>
+    <rect fill="#e5e7eb" x="60" y="402" width="610" height="10" rx="5"/>
+    <rect fill="#e5e7eb" x="60" y="420" width="590" height="10" rx="5"/>
+    <rect fill="#e5e7eb" x="60" y="438" width="300" height="10" rx="5"/>
+    <rect fill="#e5e7eb" x="60" y="468" width="610" height="10" rx="5"/>
+    <rect fill="#e5e7eb" x="60" y="486" width="260" height="10" rx="5"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#6b7280" x="700" y="327" font-size="11">Formação, atuação e trajetória (PT ou EN)</text>
 
     <!-- Cards -->
-    <rect class="outline" x="60" y="520" width="530" height="140" rx="12"/>
-    <text class="t" x="82" y="556" font-size="17" font-weight="700">Interesses</text>
-    <rect class="box" x="82" y="572" width="128" height="28" rx="14"/>
-    <text class="t" x="146" y="591" font-size="12" text-anchor="middle">Aplicações web</text>
-    <rect class="box" x="218" y="572" width="56" height="28" rx="14"/>
-    <text class="t" x="246" y="591" font-size="12" text-anchor="middle">PWA</text>
-    <rect class="box" x="282" y="572" width="166" height="28" rx="14"/>
-    <text class="t" x="365" y="591" font-size="12" text-anchor="middle">Automação com Python</text>
-    <rect class="box" x="456" y="572" width="88" height="28" rx="14"/>
-    <text class="t" x="500" y="591" font-size="12" text-anchor="middle">Front-end</text>
-    <rect class="box" x="82" y="608" width="88" height="28" rx="14"/>
-    <text class="t" x="126" y="627" font-size="12" text-anchor="middle">Back-end</text>
+    <rect fill="none" stroke="#9ca3af" stroke-width="1.5" x="60" y="520" width="530" height="140" rx="12"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="82" y="556" font-size="17" font-weight="700">Interesses</text>
+    <rect fill="#e5e7eb" x="82" y="572" width="128" height="28" rx="14"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="146" y="591" font-size="12" text-anchor="middle">Aplicações web</text>
+    <rect fill="#e5e7eb" x="218" y="572" width="56" height="28" rx="14"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="246" y="591" font-size="12" text-anchor="middle">PWA</text>
+    <rect fill="#e5e7eb" x="282" y="572" width="166" height="28" rx="14"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="365" y="591" font-size="12" text-anchor="middle">Automação com Python</text>
+    <rect fill="#e5e7eb" x="456" y="572" width="88" height="28" rx="14"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="500" y="591" font-size="12" text-anchor="middle">Front-end</text>
+    <rect fill="#e5e7eb" x="82" y="608" width="88" height="28" rx="14"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="126" y="627" font-size="12" text-anchor="middle">Back-end</text>
 
-    <rect class="outline" x="610" y="520" width="530" height="140" rx="12"/>
-    <text class="t" x="632" y="556" font-size="17" font-weight="700">Objetivos profissionais</text>
-    <rect class="box" x="632" y="574" width="480" height="10" rx="5"/>
-    <rect class="box" x="632" y="592" width="460" height="10" rx="5"/>
-    <rect class="box" x="632" y="610" width="300" height="10" rx="5"/>
+    <rect fill="none" stroke="#9ca3af" stroke-width="1.5" x="610" y="520" width="530" height="140" rx="12"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="632" y="556" font-size="17" font-weight="700">Objetivos profissionais</text>
+    <rect fill="#e5e7eb" x="632" y="574" width="480" height="10" rx="5"/>
+    <rect fill="#e5e7eb" x="632" y="592" width="460" height="10" rx="5"/>
+    <rect fill="#e5e7eb" x="632" y="610" width="300" height="10" rx="5"/>
 
     <!-- Rodapé -->
     <line x1="0" y1="712" x2="1200" y2="712" stroke="#d1d5db"/>
-    <circle class="box" cx="560" cy="744" r="13"/>
-    <circle class="box" cx="600" cy="744" r="13"/>
-    <circle class="box" cx="640" cy="744" r="13"/>
-    <text class="t muted" x="600" y="784" font-size="13" text-anchor="middle">© 2026 Jose Uliana. Todos os direitos reservados.</text>
-    <text class="t muted" x="600" y="804" font-size="11" text-anchor="middle">Feito com React + Vite</text>
+    <circle fill="#e5e7eb" cx="560" cy="744" r="13"/>
+    <circle fill="#e5e7eb" cx="600" cy="744" r="13"/>
+    <circle fill="#e5e7eb" cx="640" cy="744" r="13"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#6b7280" x="600" y="784" font-size="13" text-anchor="middle">© 2026 Jose Uliana. Todos os direitos reservados.</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#6b7280" x="600" y="804" font-size="11" text-anchor="middle">Feito com React + Vite</text>
 
     <!-- Anotações -->
-    <path class="dash" d="M1115 50 L1115 92"/>
-    <rect class="note" x="960" y="92" width="200" height="44" rx="6"/>
-    <text class="nt" x="972" y="110">Alterna o idioma PT ⇄ EN</text>
-    <text class="nt" x="972" y="126">e lembra a escolha</text>
-    <path class="dash" d="M718 50 L718 92 L700 92"/>
-    <rect class="note" x="500" y="78" width="200" height="28" rx="6"/>
-    <text class="nt" x="512" y="96">Página ativa destacada no menu</text>
-    <path class="dash" d="M650 744 L760 744"/>
-    <rect class="note" x="760" y="730" width="200" height="28" rx="6"/>
-    <text class="nt" x="772" y="748">GitHub · LinkedIn · E-mail</text>
+    <path fill="none" stroke="#d97706" stroke-width="1.2" stroke-dasharray="4 3" d="M1115 50 L1115 92"/>
+    <rect fill="#fef3c7" stroke="#d97706" stroke-width="1.2" x="960" y="92" width="200" height="44" rx="6"/>
+    <text font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#92400e" x="972" y="110">Alterna o idioma PT ⇄ EN</text>
+    <text font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#92400e" x="972" y="126">e lembra a escolha</text>
+    <path fill="none" stroke="#d97706" stroke-width="1.2" stroke-dasharray="4 3" d="M718 50 L718 92 L700 92"/>
+    <rect fill="#fef3c7" stroke="#d97706" stroke-width="1.2" x="500" y="78" width="200" height="28" rx="6"/>
+    <text font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#92400e" x="512" y="96">Página ativa destacada no menu</text>
+    <path fill="none" stroke="#d97706" stroke-width="1.2" stroke-dasharray="4 3" d="M650 744 L760 744"/>
+    <rect fill="#fef3c7" stroke="#d97706" stroke-width="1.2" x="760" y="730" width="200" height="28" rx="6"/>
+    <text font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#92400e" x="772" y="748">GitHub · LinkedIn · E-mail</text>
   </g>
 </svg>

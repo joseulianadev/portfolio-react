@@ -1,76 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 900" width="1240" height="900">
-  <style>
-    .t { font-family: Arial, Helvetica, sans-serif; fill: #374151; }
-    .muted { fill: #6b7280; }
-    .frame { fill: #ffffff; stroke: #9ca3af; stroke-width: 2; }
-    .bar { fill: #f3f4f6; }
-    .box { fill: #e5e7eb; }
-    .outline { fill: none; stroke: #9ca3af; stroke-width: 1.5; }
-    .sel { fill: #d1d5db; }
-    .note { fill: #fef3c7; stroke: #d97706; stroke-width: 1.2; }
-    .nt { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #92400e; }
-    .dash { fill: none; stroke: #d97706; stroke-width: 1.2; stroke-dasharray: 4 3; }
-  </style>
   <rect width="1240" height="900" fill="#f9fafb"/>
-  <text class="t" x="20" y="28" font-size="16" font-weight="700">Wireframe 3 — Experiências (desktop)</text>
-  <text class="t muted" x="20" y="48" font-size="12">Média fidelidade · escala de cinza · largura de referência 1200px</text>
+  <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="20" y="28" font-size="16" font-weight="700">Wireframe 3 — Experiências (desktop)</text>
+  <text font-family="Arial, Helvetica, sans-serif" fill="#6b7280" x="20" y="48" font-size="12">Média fidelidade · escala de cinza · largura de referência 1200px</text>
 
   <g transform="translate(20 64)">
-    <rect class="frame" width="1200" height="820" rx="6"/>
-    <rect class="bar" x="1" y="1" width="1198" height="63"/>
+    <rect fill="#ffffff" stroke="#9ca3af" stroke-width="2" width="1200" height="820" rx="6"/>
+    <rect fill="#f3f4f6" x="1" y="1" width="1198" height="63"/>
     <line x1="0" y1="64" x2="1200" y2="64" stroke="#d1d5db"/>
-    <text class="t" x="60" y="40" font-size="18" font-weight="700" font-family="monospace">&lt;JU /&gt;</text>
-    <text class="t" x="718" y="37" font-size="15" text-anchor="middle">Sobre Mim</text>
-    <text class="t" x="822" y="37" font-size="15" text-anchor="middle">Projetos</text>
-    <rect class="sel" x="876" y="16" width="118" height="32" rx="8"/>
-    <text class="t" x="935" y="37" font-size="15" text-anchor="middle" font-weight="700">Experiências</text>
-    <text class="t" x="1043" y="37" font-size="15" text-anchor="middle">Contato</text>
-    <rect class="outline" x="1090" y="16" width="50" height="32" rx="16"/>
-    <text class="t" x="1115" y="37" font-size="13" text-anchor="middle" font-weight="700">EN</text>
+    <text fill="#374151" x="60" y="40" font-size="18" font-weight="700" font-family="monospace">&lt;JU /&gt;</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="718" y="37" font-size="15" text-anchor="middle">Sobre Mim</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="822" y="37" font-size="15" text-anchor="middle">Projetos</text>
+    <rect fill="#d1d5db" x="876" y="16" width="118" height="32" rx="8"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="935" y="37" font-size="15" text-anchor="middle" font-weight="700">Experiências</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="1043" y="37" font-size="15" text-anchor="middle">Contato</text>
+    <rect fill="none" stroke="#9ca3af" stroke-width="1.5" x="1090" y="16" width="50" height="32" rx="16"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="1115" y="37" font-size="13" text-anchor="middle" font-weight="700">EN</text>
 
-    <text class="t" x="60" y="124" font-size="30" font-weight="700">Experiências</text>
-    <text class="t muted" x="60" y="152" font-size="15">Trabalho, formação e cursos.</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="60" y="124" font-size="30" font-weight="700">Experiências</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#6b7280" x="60" y="152" font-size="15">Trabalho, formação e cursos.</text>
 
     <!-- Item 1 -->
-    <rect class="outline" x="60" y="184" width="1080" height="150" rx="12"/>
-    <text class="t" x="84" y="222" font-size="19" font-weight="700">Cargo ou atividade</text>
-    <text class="t muted" x="84" y="246" font-size="15">Empresa ou instituição</text>
-    <text class="t" x="1116" y="222" font-size="15" text-anchor="end" font-weight="700">mês/ano – Atual</text>
-    <rect class="box" x="84" y="270" width="1000" height="10" rx="5"/>
-    <rect class="box" x="84" y="288" width="960" height="10" rx="5"/>
-    <rect class="box" x="84" y="306" width="300" height="10" rx="5"/>
+    <rect fill="none" stroke="#9ca3af" stroke-width="1.5" x="60" y="184" width="1080" height="150" rx="12"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="84" y="222" font-size="19" font-weight="700">Cargo ou atividade</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#6b7280" x="84" y="246" font-size="15">Empresa ou instituição</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="1116" y="222" font-size="15" text-anchor="end" font-weight="700">mês/ano – Atual</text>
+    <rect fill="#e5e7eb" x="84" y="270" width="1000" height="10" rx="5"/>
+    <rect fill="#e5e7eb" x="84" y="288" width="960" height="10" rx="5"/>
+    <rect fill="#e5e7eb" x="84" y="306" width="300" height="10" rx="5"/>
 
     <!-- Item 2 -->
-    <rect class="outline" x="60" y="354" width="1080" height="132" rx="12"/>
-    <text class="t" x="84" y="392" font-size="19" font-weight="700">Cargo ou atividade</text>
-    <text class="t muted" x="84" y="416" font-size="15">Empresa ou instituição</text>
-    <text class="t" x="1116" y="392" font-size="15" text-anchor="end" font-weight="700">ano – ano (previsão)</text>
-    <rect class="box" x="84" y="440" width="1000" height="10" rx="5"/>
-    <rect class="box" x="84" y="458" width="520" height="10" rx="5"/>
+    <rect fill="none" stroke="#9ca3af" stroke-width="1.5" x="60" y="354" width="1080" height="132" rx="12"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="84" y="392" font-size="19" font-weight="700">Cargo ou atividade</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#6b7280" x="84" y="416" font-size="15">Empresa ou instituição</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="1116" y="392" font-size="15" text-anchor="end" font-weight="700">ano – ano (previsão)</text>
+    <rect fill="#e5e7eb" x="84" y="440" width="1000" height="10" rx="5"/>
+    <rect fill="#e5e7eb" x="84" y="458" width="520" height="10" rx="5"/>
 
     <!-- Item 3 -->
-    <rect class="outline" x="60" y="506" width="1080" height="114" rx="12"/>
-    <text class="t" x="84" y="544" font-size="19" font-weight="700">Cargo ou atividade</text>
-    <text class="t muted" x="84" y="568" font-size="15">Empresa ou instituição</text>
-    <text class="t" x="1116" y="544" font-size="15" text-anchor="end" font-weight="700">Em curso</text>
-    <rect class="box" x="84" y="592" width="360" height="10" rx="5"/>
+    <rect fill="none" stroke="#9ca3af" stroke-width="1.5" x="60" y="506" width="1080" height="114" rx="12"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="84" y="544" font-size="19" font-weight="700">Cargo ou atividade</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#6b7280" x="84" y="568" font-size="15">Empresa ou instituição</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#374151" x="1116" y="544" font-size="15" text-anchor="end" font-weight="700">Em curso</text>
+    <rect fill="#e5e7eb" x="84" y="592" width="360" height="10" rx="5"/>
 
     <!-- Rodapé -->
     <line x1="0" y1="712" x2="1200" y2="712" stroke="#d1d5db"/>
-    <circle class="box" cx="560" cy="744" r="13"/>
-    <circle class="box" cx="600" cy="744" r="13"/>
-    <circle class="box" cx="640" cy="744" r="13"/>
-    <text class="t muted" x="600" y="784" font-size="13" text-anchor="middle">© 2026 Jose Uliana. Todos os direitos reservados.</text>
-    <text class="t muted" x="600" y="804" font-size="11" text-anchor="middle">Feito com React + Vite</text>
+    <circle fill="#e5e7eb" cx="560" cy="744" r="13"/>
+    <circle fill="#e5e7eb" cx="600" cy="744" r="13"/>
+    <circle fill="#e5e7eb" cx="640" cy="744" r="13"/>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#6b7280" x="600" y="784" font-size="13" text-anchor="middle">© 2026 Jose Uliana. Todos os direitos reservados.</text>
+    <text font-family="Arial, Helvetica, sans-serif" fill="#6b7280" x="600" y="804" font-size="11" text-anchor="middle">Feito com React + Vite</text>
 
     <!-- Anotações -->
-    <rect class="note" x="760" y="96" width="380" height="44" rx="6"/>
-    <text class="nt" x="772" y="114">Cada item: empresa/instituição, cargo ou atividade,</text>
-    <text class="nt" x="772" y="130">período e breve descrição. Mais recentes primeiro.</text>
-    <path class="dash" d="M1116 230 L1116 254 L1000 254"/>
-    <rect class="note" x="780" y="640" width="360" height="44" rx="6"/>
-    <text class="nt" x="792" y="658">Período aceita mês/ano, só o ano ou texto livre</text>
-    <text class="nt" x="792" y="674">(ex.: "Em curso"). No celular, o período desce.</text>
-    <path class="dash" d="M1116 552 L1160 552 L1160 640"/>
+    <rect fill="#fef3c7" stroke="#d97706" stroke-width="1.2" x="760" y="96" width="380" height="44" rx="6"/>
+    <text font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#92400e" x="772" y="114">Cada item: empresa/instituição, cargo ou atividade,</text>
+    <text font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#92400e" x="772" y="130">período e breve descrição. Mais recentes primeiro.</text>
+    <path fill="none" stroke="#d97706" stroke-width="1.2" stroke-dasharray="4 3" d="M1116 230 L1116 254 L1000 254"/>
+    <rect fill="#fef3c7" stroke="#d97706" stroke-width="1.2" x="780" y="640" width="360" height="44" rx="6"/>
+    <text font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#92400e" x="792" y="658">Período aceita mês/ano, só o ano ou texto livre</text>
+    <text font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#92400e" x="792" y="674">(ex.: "Em curso"). No celular, o período desce.</text>
+    <path fill="none" stroke="#d97706" stroke-width="1.2" stroke-dasharray="4 3" d="M1116 552 L1160 552 L1160 640"/>
   </g>
 </svg>
