@@ -46,71 +46,6 @@ export const about = {
 // technologies e repo não existem na Central: preencha à mão. Campos vazios não aparecem no site.
 export const projects = [
   {
-    id: 'site-alpha-vida',
-    name: 'Site Alpha Vida',
-    date: '2025-01-01', // TODO: data não registrada na Central
-    description: {
-      pt: 'Site institucional da marca fictícia de ambulâncias Alpha Vida, feito como projeto da faculdade.',
-      en: 'Corporate website for the fictional ambulance brand Alpha Vida, built as a university project.',
-    },
-    technologies: [],
-    repo: '',
-    media: '/projects/placeholder.svg',
-    mediaAlt: { pt: 'Tela do site Alpha Vida', en: 'Alpha Vida website screen' },
-  },
-  {
-    id: 'alicerce',
-    name: 'Alicerce (Beta Site)',
-    date: '2025-01-01', // TODO: data não registrada na Central
-    description: {
-      pt: 'Protótipo de site para loja de materiais de construção, com entrega em 24h.',
-      en: 'Prototype website for a building materials store, with 24-hour delivery.',
-    },
-    technologies: [],
-    repo: '',
-    media: '/projects/placeholder.svg',
-    mediaAlt: { pt: 'Tela do protótipo Alicerce', en: 'Alicerce prototype screen' },
-  },
-  {
-    id: 'portfolio-anterior',
-    name: 'Portfólio',
-    date: '2026-08-07',
-    description: {
-      pt: 'Portfólio pessoal de uma página, com elementos 3D.',
-      en: 'Personal one-page portfolio with 3D elements.',
-    },
-    technologies: [],
-    repo: '',
-    media: '/projects/placeholder.svg',
-    mediaAlt: { pt: 'Tela do portfólio anterior', en: 'Previous portfolio screen' },
-  },
-  {
-    id: 'prancheta-de-boxes',
-    name: 'Prancheta de Boxes',
-    date: '2026-08-21',
-    description: {
-      pt: 'Planejamento e acompanhamento de paradas de box para kart endurance, com replanejamento ao vivo e sala compartilhada.',
-      en: 'Pit-stop planning and tracking for endurance karting, with live replanning and a shared room.',
-    },
-    technologies: [],
-    repo: '',
-    media: '/projects/placeholder.svg',
-    mediaAlt: { pt: 'Tela da Prancheta de Boxes', en: 'Prancheta de Boxes screen' },
-  },
-  {
-    id: 'nem',
-    name: 'NEM — Nota Eletrônica de Montaria',
-    date: '2026-10-26',
-    description: {
-      pt: 'SaaS para juízes de rodeio: sorteio, notas, rounds, classificação, corte e premiação, substituindo a planilha Excel.',
-      en: 'SaaS for rodeo judges: draw, scoring, rounds, ranking, cuts and awards, replacing the Excel spreadsheet.',
-    },
-    technologies: [],
-    repo: '',
-    media: '/projects/placeholder.svg',
-    mediaAlt: { pt: 'Tela do NEM', en: 'NEM screen' },
-  },
-  {
     id: 'sportslab',
     name: 'SportsLab',
     date: '2026-10-28',
@@ -148,45 +83,6 @@ export const projects = [
     repo: '',
     media: '/projects/site-eduardo-escobar.png',
     mediaAlt: { pt: 'Página inicial do site Eduardo Escobar', en: 'Eduardo Escobar website home page' },
-  },
-  {
-    id: 'alphasync',
-    name: 'AlphaSync',
-    date: '2026-11-01',
-    description: {
-      pt: 'Sistema de gestão de atendimento pré-hospitalar (APH): atendimentos, viaturas, eventos e fichas clínicas, funcionando offline.',
-      en: 'Pre-hospital care management system: calls, ambulances, events and clinical records, working offline.',
-    },
-    technologies: [],
-    repo: '',
-    media: '/projects/placeholder.svg',
-    mediaAlt: { pt: 'Tela do AlphaSync', en: 'AlphaSync screen' },
-  },
-  {
-    id: 'logsync',
-    name: 'LogSync',
-    date: '2026-11-04',
-    description: {
-      pt: 'App desktop para Windows, 100% offline: lê PDFs de registros de jornada, analisa a jornada de motoristas e gera folhas de ponto corrigidas em Excel ou PDF.',
-      en: 'Offline Windows desktop app: reads driver logbook PDFs, analyzes working hours and generates corrected timesheets in Excel or PDF.',
-    },
-    technologies: [],
-    repo: '',
-    media: '/projects/placeholder.svg',
-    mediaAlt: { pt: 'Tela do LogSync', en: 'LogSync screen' },
-  },
-  {
-    id: 'central-do-jose',
-    name: 'Central do José',
-    date: '2026-11-04',
-    description: {
-      pt: 'Painel web com a visão geral de todos os projetos: o que precisa de atenção, um cartão por projeto, prospecção, próximos posts e pendências. Funciona no PC e no celular.',
-      en: 'Web dashboard with an overview of all projects: what needs attention, a card per project, prospecting, upcoming posts and pending tasks. Works on desktop and mobile.',
-    },
-    technologies: [],
-    repo: '',
-    media: '/projects/placeholder.svg',
-    mediaAlt: { pt: 'Tela da Central do José', en: 'Central do José screen' },
   },
 ]
 
